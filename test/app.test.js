@@ -3,7 +3,7 @@ const assert = require('node:assert');
 const { add, parseNumber, handle } = require('../src/app');
 
 test('add additionne deux nombres', () => {
-  assert.strictEqual(add(2, 3), 6);
+  assert.strictEqual(add(2, 3), 5);
 });
 
 test('parseNumber convertit une chaîne en nombre', () => {
